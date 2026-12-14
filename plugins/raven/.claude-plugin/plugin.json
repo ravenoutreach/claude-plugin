@@ -1,0 +1,27 @@
+{
+  "name": "raven",
+  "displayName": "Raven",
+  "version": "1.0.0",
+  "description": "Find customers for what you're building: B2B leads and local businesses with published emails, people asking for what you sell, lookalike companies, newsletters and podcasts that reach your buyers, and cold emails grounded in each website. Sends leads to Instantly, Smartlead, HubSpot or Clay.",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Raven Outreach",
+    "email": "support@ravenoutreach.com",
+    "url": "https://ravenoutreach.com"
+  },
+  "homepage": "https://ravenoutreach.com/docs/mcp",
+  "license": "MIT",
+  "keywords": [
+    "sales",
+    "lead-generation",
+    "prospecting",
+    "cold-email",
+    "outreach",
+    "email-finder",
+    "buying-signals",
+    "b2b",
+    "gtm",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://ravenoutreach.com/privacy"
+}
