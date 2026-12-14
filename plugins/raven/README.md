@@ -8,23 +8,18 @@ The plugin connects Claude Code to [Raven](https://ravenoutreach.com) and adds e
 |---|---|
 | `find-customers` | "Who should I sell this project to? Find me my first 50 customers." |
 | `local-leads` | "Find independent dental practices in Portland with an email, and write each a first email." |
-| `find-email` | "What's the contact email on acme.com, and where is it published?" |
+| `find-email` | "What's the contact email on Acme's website, and where is it published?" |
 | `write-outreach` | "Write a cold email to each of these five companies and send them to my Instantly campaign." |
 | `buying-signals` | "Find people on Reddit and LinkedIn asking for a tool like mine this month." |
-| `lookalikes` | "Find 20 companies like linear.app and vercel.com." |
+| `lookalikes` | "Find 20 companies like Linear and Vercel." |
 | `find-partners` | "Which newsletters and podcasts reach indie SaaS founders, and do they take sponsors?" |
 | `team-checkin` | "How's my Raven team doing? Anything new?" |
 
-You can also run one directly, for example `/raven:find-customers`.
+You can also start a skill yourself from the slash-command menu.
 
-## Install
+## Getting started
 
-```sh
-claude plugin marketplace add ravenoutreach/claude-plugin
-claude plugin install raven@ravenoutreach
-```
-
-Then sign in to Raven: start Claude Code, run `/mcp`, choose **raven** and finish signing in in your browser. New Raven accounts start with a free trial.
+Add Raven from Claude's plugin directory. The first time Claude needs Raven, sign in: choose **raven** in Claude Code's list of MCP servers and finish signing in in your browser. New Raven accounts start with a free trial.
 
 ## What you get back
 
@@ -38,9 +33,9 @@ Then sign in to Raven: start Claude Code, run `/mcp`, choose **raven** and finis
 
 The plugin runs nothing on your machine. It adds one remote connection, Raven's server at `https://api.ravenoutreach.com/mcp`, and eight skills (instructions for Claude).
 
-- **What goes to Raven:** only what Claude passes to a Raven tool when you ask for something: website addresses, what you sell and who you're looking for, your answers to your team's questions, and the leads or tables you choose to send. Claude doesn't send your code or files to Raven; when a skill reads your project (to understand what you're building), that stays in your Claude session.
+- **What goes to Raven:** only what Claude passes to a Raven tool when you ask for something: website addresses, what you sell and who you're looking for, your answers to your team's questions, and the leads or tables you choose to send. Claude doesn't send your code or files to Raven. If you ask Claude to work out what you sell from your project, it reads the project's own description in your session and sends Raven only a short description of the product.
 - **Sign-in:** you sign in to Raven in your browser; Claude Code keeps the sign-in token.
-- **A plugin marker:** each request carries the header `X-Raven-Via: claude-plugin/<version>`, so Raven can count how many tool calls come through this plugin. It identifies the plugin, not you.
+- **A plugin marker:** each request carries a header (X-Raven-Via) that names this plugin, so Raven can count how many tool calls come through it. It identifies the plugin, not you.
 - **What Raven keeps:** quick lookups (`find_email`, `draft_outreach`, lookalike and partner searches) aren't stored. Teams, Lead List tables and anything you save stay private to your Raven account until you delete them.
 - **Where your leads go:** only where you send them: Instantly, Smartlead, lemlist, HeyReach, Apollo, HubSpot or Clay, using accounts you connect in Raven. Claude asks you first.
 - **Raven's own service providers:** to do the research, Raven's server uses AI, web search and contact-lookup providers, which receive what's needed for each request (for example, search terms). They're listed in Raven's [privacy policy](https://ravenoutreach.com/privacy#service-providers).
@@ -69,6 +64,15 @@ Raven returns the business contact details of named people: name, role, the work
 - **How to be removed:** anyone listed can opt out at https://ravenoutreach.com/opt-out or by emailing support@ravenoutreach.com. Raven then deletes their address and details everywhere it holds them, and keeps only a one-way hash of the address (or the domain, for a whole-domain opt-out) so it isn't researched again.
 
 See the [privacy policy](https://ravenoutreach.com/privacy) and [terms](https://ravenoutreach.com/terms).
+
+## Troubleshooting
+
+- **Raven's tools don't appear, or Claude says Raven needs sign-in:** choose **raven** in Claude Code's list of MCP servers and sign in again in your browser.
+- **A call stops with a trial or plan message, or Raven says the team is waiting:** the free trial has ended or the month's limit is reached. Claude shares the Billing link: choose a plan or raise the limit there, and the team can work again.
+- **No email found:** the site doesn't publish one Raven can read. Raven never guesses one; ask Claude to find the right person at the company instead, or use the company's contact form.
+- **A site was skipped:** it opted out of Raven, or its robots.txt rules don't allow Raven. That's on purpose.
+- **A team seems quiet:** teams work in short stretches through the day, up to their daily hours. Ask "How's my Raven team doing?" to see what each teammate is on.
+- **Anything else:** email support@ravenoutreach.com.
 
 ## Support
 

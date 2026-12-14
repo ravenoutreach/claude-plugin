@@ -1,6 +1,6 @@
 # Raven GTM Live-Research Playbooks
 
-Pure brief templates for live, user-directed web research. No contacts are stored here; every run researches public websites live and honours `robots.txt` and global opt-outs.
+Pure brief templates for live, user-directed web research. No contacts are stored here; every run researches public websites live and honours each site's crawling rules and global opt-outs.
 
 ---
 
