@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://api.ravenoutreach.com/mcp",
       "headers": {
-        "X-Raven-Via": "claude-plugin/1.0.0"
+        "X-Raven-Via": "claude-plugin/1.0.1"
       }
     }
   }
