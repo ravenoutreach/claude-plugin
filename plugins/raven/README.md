@@ -43,6 +43,7 @@ The plugin runs nothing on your machine. It adds one remote connection, Raven's 
 - **A plugin marker:** each request carries the header `X-Raven-Via: claude-plugin/<version>`, so Raven can count how many tool calls come through this plugin. It identifies the plugin, not you.
 - **What Raven keeps:** quick lookups (`find_email`, `draft_outreach`, lookalike and partner searches) aren't stored. Teams, Lead List tables and anything you save stay private to your Raven account until you delete them.
 - **Where your leads go:** only where you send them: Instantly, Smartlead, HubSpot or Clay, using accounts you connect in Raven. Claude asks you first.
+- **Raven's own service providers:** to do the research, Raven's server uses AI, web search and contact-lookup providers, which receive what's needed for each request (for example, search terms). They're listed in Raven's [privacy policy](https://ravenoutreach.com/privacy#service-providers).
 
 Raven reads public business websites live, honours `robots.txt` and opt-outs, and never crawls LinkedIn directly. Anyone can opt out at https://ravenoutreach.com/opt-out. See the [privacy policy](https://ravenoutreach.com/privacy) and [terms](https://ravenoutreach.com/terms).
 
