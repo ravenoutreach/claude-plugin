@@ -1,7 +1,7 @@
 {
   "name": "raven",
   "displayName": "Raven",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Find customers for what you're building: B2B leads and local businesses with published emails, people asking for what you sell, lookalike companies, newsletters and podcasts that reach your buyers, and cold emails grounded in each website. Sends leads to your own Instantly, Smartlead, lemlist, HeyReach, Apollo, HubSpot or Clay.",
   "icon": "./.claude-plugin/icon.png",
   "author": {

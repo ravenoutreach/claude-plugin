@@ -42,7 +42,6 @@ The plugin runs nothing on your machine. It adds one remote connection, Raven's 
 
 - **What goes to Raven:** only what Claude passes to a Raven tool when you ask for something: website addresses, what you sell and who you're looking for, your answers to your team's questions, and the leads or tables you choose to send. Claude doesn't send your code or files to Raven. If you ask Claude to work out what you sell from your project, it reads the project's own description in your session and sends Raven only a short description of the product.
 - **Sign-in:** you sign in to Raven in your browser; Claude Code keeps the sign-in token.
-- **A plugin marker:** each request carries a header (X-Raven-Via) that names this plugin, so Raven can count how many tool calls come through it. It identifies the plugin, not you.
 - **What Raven keeps:** quick lookups (`find_email`, `draft_outreach`, lookalike and partner searches) aren't stored. Teams, Lead List tables and anything you save stay private to your Raven account until you delete them.
 - **Where your leads go:** only where you send them: Instantly, Smartlead, lemlist, HeyReach, Apollo, HubSpot or Clay, using accounts you connect in Raven. Claude asks you first.
 - **Raven's own service providers:** to do the research, Raven's server uses AI, web search and contact-lookup providers, which receive what's needed for each request (for example, search terms). They're listed in Raven's [privacy policy](https://ravenoutreach.com/privacy#service-providers).

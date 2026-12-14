@@ -10,7 +10,7 @@
       "name": "raven",
       "source": "./plugins/raven",
       "description": "Find customers for what you're building: B2B leads and local businesses with published emails, people asking for what you sell, lookalike companies, newsletters and podcasts that reach your buyers, and cold emails grounded in each website. Sends leads to your own Instantly, Smartlead, lemlist, HeyReach, Apollo, HubSpot or Clay.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "category": "sales",
       "tags": [
         "sales",
