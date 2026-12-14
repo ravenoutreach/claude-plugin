@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "raven": {
-      "type": "http",
-      "url": "https://api.ravenoutreach.com/mcp"
-    }
-  }
-}

@@ -2,7 +2,7 @@
 
 Find customers for what you're building, from inside Claude Code: B2B leads and local businesses with published emails, people asking for what you sell, companies like your best customers, newsletters and podcasts that reach your buyers, and cold emails grounded in each company's website.
 
-The plugin connects Claude Code to [Raven](https://ravenoutreach.com) and adds eight skills. Claude picks the right one from what you ask, and asks you before anything that puts Raven's team to work.
+The plugin adds eight skills for working with [Raven](https://ravenoutreach.com) through Raven's connector. Claude picks the right one from what you ask, and asks you before anything that puts Raven's team to work.
 
 | Skill | Ask, for example |
 |---|---|
@@ -19,14 +19,22 @@ You can also start a skill yourself from the slash-command menu.
 
 ## Getting started
 
-Add Raven from Claude's plugin directory, or from this repository:
+The skills use Raven's tools, which come from Raven's connector. Connect it first:
 
-```sh
-claude plugin marketplace add ravenoutreach/claude-plugin
-claude plugin install raven@ravenoutreach
-```
+1. Add Raven from Claude's connector directory (https://claude.ai/directory/raven) and sign in. Claude Code signed in with your Claude account uses the same connector. Otherwise, add Raven's server to Claude Code, then run `/mcp`, choose **raven** and sign in:
 
-The first time Claude needs Raven, sign in: run `/mcp`, choose **raven** and finish signing in in your browser. New Raven accounts start with a free trial.
+   ```sh
+   claude mcp add --transport http --scope user raven https://api.ravenoutreach.com/mcp
+   ```
+
+2. Add this plugin from Claude's plugin directory, or from this repository:
+
+   ```sh
+   claude plugin marketplace add ravenoutreach/claude-plugin
+   claude plugin install raven@ravenoutreach
+   ```
+
+New Raven accounts start with a free trial.
 
 ## What you get back
 
@@ -38,7 +46,7 @@ The first time Claude needs Raven, sign in: run `/mcp`, choose **raven** and fin
 
 ## What it sends, and where
 
-The plugin runs nothing on your machine. It adds one remote connection, Raven's server at `https://api.ravenoutreach.com/mcp`, and eight skills (instructions for Claude).
+The plugin runs nothing on your machine and adds no connection of its own: it's eight skills (instructions for Claude) that use Raven's connector, which talks to Raven's server at `https://api.ravenoutreach.com/mcp`.
 
 - **What goes to Raven:** only what Claude passes to a Raven tool when you ask for something: website addresses, what you sell and who you're looking for, your answers to your team's questions, and the leads or tables you choose to send. Claude doesn't send your code or files to Raven. If you ask Claude to work out what you sell from your project, it reads the project's own description in your session and sends Raven only a short description of the product.
 - **Sign-in:** you sign in to Raven in your browser; Claude Code keeps the sign-in token.
@@ -73,7 +81,7 @@ See the [privacy policy](https://ravenoutreach.com/privacy) and [terms](https://
 
 ## Troubleshooting
 
-- **Raven's tools don't appear, or Claude says Raven needs sign-in:** choose **raven** in Claude Code's list of MCP servers and sign in again in your browser.
+- **Raven's tools don't appear, or Claude says Raven needs sign-in:** add Raven from Claude's connector directory, or sign in again from Claude Code's list of MCP servers.
 - **A call stops with a trial or plan message, or Raven says the team is waiting:** the free trial has ended or the month's limit is reached. Claude shares the Billing link: choose a plan or raise the limit there, and the team can work again.
 - **No email found:** the site doesn't publish one Raven can read. Raven never guesses one; ask Claude to find the right person at the company instead, or use the company's contact form.
 - **A site was skipped:** it opted out of Raven, or its robots.txt rules don't allow Raven. That's on purpose.
