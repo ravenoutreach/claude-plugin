@@ -7,7 +7,7 @@ description: Use when the user asks how their Raven team is doing, what's new, w
 
 ## Before you start
 
-Raven's tools come from Raven's connector. If they aren't available, or a call says Raven needs sign-in, ask the user to add Raven from Claude's connector directory and sign in (in Claude apps, under Settings → Connectors). Claude Code signed in with a Claude account uses the same connector; otherwise Raven can be added to Claude Code's list of MCP servers.
+Raven's tools come from the Raven connector in Claude's connector directory. If they aren't available, or a call says Raven needs sign-in, ask the user to add the Raven connector from Claude's connector directory and sign in (in Claude apps, under Settings → Connectors). Claude Code uses the same connector when it's signed in with the user's Claude account.
 
 ## 1. What needs the user
 

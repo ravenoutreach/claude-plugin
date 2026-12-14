@@ -7,7 +7,7 @@ description: Use when the user wants cold emails, LinkedIn notes or contact-form
 
 ## Before you start
 
-- Raven's tools come from Raven's connector. If they aren't available, or a call says Raven needs sign-in, ask the user to add Raven from Claude's connector directory and sign in (in Claude apps, under Settings → Connectors). Claude Code signed in with a Claude account uses the same connector; otherwise Raven can be added to Claude Code's list of MCP servers. New Raven accounts start with a free trial.
+- Raven's tools come from the Raven connector in Claude's connector directory. If they aren't available, or a call says Raven needs sign-in, ask the user to add the Raven connector from Claude's connector directory and sign in (in Claude apps, under Settings → Connectors). Claude Code uses the same connector when it's signed in with the user's Claude account. New Raven accounts start with a free trial.
 - Ask what the user sells, who it's for and the tone they want, if you don't know yet.
 
 ## A few websites (ask first)
