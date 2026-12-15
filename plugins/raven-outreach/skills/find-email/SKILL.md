@@ -7,7 +7,7 @@ description: Use when the user wants the contact email for a company or website,
 
 ## Before you start
 
-Raven's tools come from this plugin's `raven` connection. If they aren't available, or a call says Raven needs sign-in, ask the user to sign in to Raven: in Claude Code, from its list of MCP servers (choose **raven**); in Claude apps, under Settings → Connectors. New Raven accounts start with a free trial.
+Raven's tools come from this plugin's `raven` connection. If they aren't available, or a call says Raven needs sign-in, ask the user to sign in to Raven: in Claude Code, from its list of MCP servers (choose **raven**); in Claude apps, under Settings → Connectors. New Raven accounts start with free funds to try the team.
 
 ## Find it
 

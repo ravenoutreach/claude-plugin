@@ -26,7 +26,7 @@ claude plugin marketplace add ravenoutreach/claude-plugin
 claude plugin install raven-outreach@ravenoutreach
 ```
 
-The first time Claude needs Raven, sign in: run `/mcp`, choose **raven** and finish signing in in your browser. New Raven accounts start with a free trial.
+The first time Claude needs Raven, sign in: run `/mcp`, choose **raven** and finish signing in in your browser. New Raven accounts start with free funds to try the team.
 
 ## What you get back
 
@@ -58,7 +58,7 @@ Most of Raven's tools read: they search, look things up and return results. The 
   - `message_team` sends your message to your Raven team. `report_outreach` tells Raven what happened to emails you sent; a bounce, unsubscribe or complaint stops that person being contacted through Raven again.
   - No tool sends an email, LinkedIn message or contact-form message itself. Raven writes drafts; you send them.
 - **Delete:** `delete_team`, `purge_team`, `delete_schedule`, `delete_signal_monitor` and `delete_buying_signal_watch` permanently delete what they name from your Raven account. `update_task` can cancel a teammate's task, and `update_team` can pause or archive a team.
-- **Pay:** no tool makes a payment or changes your plan; you choose a plan only in Raven's Billing page. Tools that put Raven's team to work (for example `create_team`, `approve_plan`, `run_column`, `fill_from_directory`, `draft_outreach`, the lookalike, partner and buying-signal searches, or raising a team's daily hours or a target) use your free trial, and after it the time worked is billed to your plan, up to your monthly limit.
+- **Pay:** no tool makes a payment or changes your plan; you add funds or change your plan only in Raven's Billing page. Tools that put Raven's team to work (for example `create_team`, `approve_plan`, `run_column`, `fill_from_directory`, `draft_outreach`, the lookalike, partner and buying-signal searches, or raising a team's daily hours or a target) use the time teammates work, paid from your funds (a new account starts with free funds) or billed by monthly invoice, up to your monthly limit.
 - **Publish or change access:** no tool publishes anything publicly or changes who can access your account, workspaces or connected tools.
 
 ## Whose data Raven returns, and how to be removed
@@ -75,7 +75,7 @@ See the [privacy policy](https://ravenoutreach.com/privacy) and [terms](https://
 
 - **Raven's tools don't appear, or Claude says Raven needs sign-in:** choose **raven** in Claude Code's list of MCP servers and sign in again in your browser.
 - **Raven's tools appear twice:** you've also added the Raven connector in Claude. Both reach the same Raven account; turn one of them off.
-- **A call stops with a trial or plan message, or Raven says the team is waiting:** the free trial has ended or the month's limit is reached. Claude shares the Billing link: choose a plan or raise the limit there, and the team can work again.
+- **A call stops with a funds or plan message, or Raven says the team is waiting:** the funds have run out or the month's limit is reached. Claude shares the Billing link: add funds or raise the limit there, and the team can work again.
 - **No email found:** the site doesn't publish one Raven can read. Raven never guesses one; ask Claude to find the right person at the company instead, or use the company's contact form.
 - **A site was skipped:** it opted out of Raven, or its robots.txt rules don't allow Raven. That's on purpose.
 - **A team seems quiet:** teams work in short stretches through the day, up to their daily hours. Ask "How's my Raven team doing?" to see what each teammate is on.
