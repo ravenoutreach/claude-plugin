@@ -2,11 +2,35 @@
 
 Find leads and your first customers from inside Claude. Raven reads company websites live, finds the business email each one publishes, shows you the page it came from, and writes a cold email from what the site says. It also finds people asking for what you sell, companies like your best customers, and newsletters and podcasts that reach your buyers.
 
-Try this first, with your own kind of business and place:
+## Start in three steps
 
-> Use Raven to find dentists in Portland, Oregon, and the email each one publishes on its own website.
+These are for the Claude desktop app and claude.ai. You don't need a terminal. To see them done, open [Raven with Claude](https://ravenoutreach.com/docs/claude?from=plugin), a help page with a short video.
 
-The plugin connects Claude to [Raven](https://ravenoutreach.com) and adds nine skills. Claude picks the right one from what you ask, and asks you before anything that puts Raven's team to work.
+1. **Add the plugin.** In Claude's sidebar, select **Plugins** (or **Customize**, then **Plugins**, if yours still has the older name). Search for **Raven**, or look under **Discover** if you see it, and select **Add**.
+2. **Connect Raven.** Adding the plugin doesn't sign you in, so this step is what makes it work. Open **Raven** on the same **Plugins** page and find its **raven** connector, which may be on a **Connectors** tab. Add it if it isn't added yet, then connect it. Raven opens in your browser: sign in, or make a free account the same way, and select **Approve**. The connector then says **Connected**.
+3. **Ask.** Start a new chat and paste this, with your own kind of business and place:
+
+   > Use Raven to find dentists in Portland, Oregon, and the email each one publishes on its own website.
+
+   Claude may ask before it uses one of Raven's tools. Select **Allow once** or **Always allow**.
+
+   Claude tells you how many there are, then shows you up to five with an email. Ask for more and it adds up to 10 at a time, until you have 50 with an email. All of that is free, within Raven's daily limit on email checks. It needs web search turned on in Claude.
+
+   If your buyers aren't local, say what you sell instead:
+
+   > Use Raven to find leads for me. I sell onboarding software to small SaaS companies.
+
+   You get the same 50 free, each with the email it publishes and the page it's on. Claude says what paid work costs, and asks you, before any of it starts.
+
+A new Raven account needs no card and starts with free funds to try the team. On a Claude Team or Enterprise plan, an Owner may have to add Raven's connector before you can connect it.
+
+### In Claude Code
+
+Add Raven from Claude's plugin directory, then type `/mcp`, choose **raven**, select **Authenticate** and finish signing in in your browser.
+
+## What you can ask
+
+The plugin adds nine skills that use your [Raven](https://ravenoutreach.com) account. Once Raven is connected, Claude picks the right one from what you ask, and asks you before anything that puts Raven's team to work.
 
 | Skill | Ask, for example |
 |---|---|
@@ -20,11 +44,7 @@ The plugin connects Claude to [Raven](https://ravenoutreach.com) and adds nine s
 | `find-partners` | "Which newsletters and podcasts reach indie SaaS founders, and do they take sponsors?" |
 | `team-checkin` | "How's my Raven team doing? Anything new?" |
 
-You can also start a skill yourself from the slash-command menu.
-
-## Getting started
-
-Add Raven from Claude's plugin directory. The first time Claude needs Raven, sign in: in Claude Code, choose **raven** in its list of MCP servers and finish signing in in your browser. New Raven accounts start with free funds to try the team.
+You can also start a skill yourself: type `/` in the message box and choose it.
 
 ## What you get back
 
@@ -32,21 +52,33 @@ Add Raven from Claude's plugin directory. The first time Claude needs Raven, sig
 - Published business emails, each with the page it was found on. Raven never guesses an address.
 - Answers to your own questions about each company ("Do they offer emergency service?"), with a quote from their site.
 - First emails written from what each company says, ready for Instantly, Smartlead, lemlist, HeyReach, Apollo, HubSpot or Clay.
-- A Raven team that keeps finding leads every day, which you check on from Claude Code or the Raven app.
+- A Raven team that keeps finding leads every day, which you check on from Claude or the Raven app.
+
+## Troubleshooting
+
+- **Claude says Raven isn't connected, or doesn't use it:** in the desktop app or claude.ai, open **Plugins** (or **Customize**, then **Plugins**), then **Raven**, and check that its **raven** connector says **Connected**. If it doesn't, connect it there. Then check that Raven is on in your chat: select **+** in the message box, then **Connectors** or **Plugins**. In Claude Code, type `/mcp`, choose **raven** and sign in again.
+- **You can't add the connector:** on a Team or Enterprise plan, ask an Owner of your organization to add it, then connect it with your own Raven account.
+- **The sign-in page timed out:** a connection has to be finished within 15 minutes. Go back to Raven's page in Claude and connect again.
+- **You already use Raven's connector in Claude:** the plugin reaches the same Raven account, so its connector may already say **Connected**.
+- **A call stops with a funds or plan message, or Raven says the team is waiting:** the funds have run out or the month's limit is reached. Claude shares the Billing link: add funds or raise the limit there, and the team can work again.
+- **No email found:** the site doesn't publish one Raven can read. Raven never guesses one; ask Claude to find the right person at the company instead, or use the company's contact form.
+- **A site was skipped:** it opted out of Raven, or its robots.txt rules don't allow Raven. That's on purpose.
+- **A team seems quiet:** teams work in short stretches through the day, up to their daily hours. Ask "How's my Raven team doing?" to see what each teammate is on.
+- **Still stuck?** Open [Raven with Claude](https://ravenoutreach.com/docs/claude?from=plugin) for the steps and the video, or email support@ravenoutreach.com.
 
 ## What it sends, and where
 
-The plugin runs nothing on your machine. It adds one remote connection, Raven's server at `https://api.ravenoutreach.com/mcp` (the same server as the Raven connector in Claude's connector directory), and nine skills (instructions for Claude).
+The plugin runs nothing on your machine. It adds one remote connection, Raven's server at `https://api.ravenoutreach.com/mcp`, and nine skills (instructions for Claude).
 
 - **What goes to Raven:** only what Claude passes to a Raven tool when you ask for something: website addresses, what you sell and who you're looking for, your answers to your team's questions, and the leads or tables you choose to send. Claude doesn't send your code or files to Raven. If you ask Claude to work out what you sell from your project, it reads the project's own description in your session and sends Raven only a short description of the product.
-- **Sign-in:** you sign in to Raven in your browser; Claude Code keeps the sign-in token.
+- **Sign-in:** you sign in to Raven in your browser, and Claude keeps the sign-in token.
 - **What Raven keeps:** quick lookups (`find_email`, `draft_outreach`, lookalike and partner searches) aren't stored. Teams, Lead List tables and anything you save stay private to your Raven account until you delete them.
 - **Where your leads go:** only where you send them: Instantly, Smartlead, lemlist, HeyReach, Apollo, HubSpot or Clay, using accounts you connect in Raven. Claude asks you first.
 - **Raven's own service providers:** to do the research, Raven's server uses AI, web search and contact-lookup providers, which receive what's needed for each request (for example, search terms). They're listed in Raven's [privacy policy](https://ravenoutreach.com/privacy#service-providers).
 
 ## What Raven's tools can do
 
-Most of Raven's tools read: they search, look things up and return results. The ones below act. Every skill tells Claude to get your go-ahead before using them, and Claude Code also asks your permission before a tool you haven't allowed.
+Most of Raven's tools read: they search, look things up and return results. The ones below act. Every skill tells Claude to get your go-ahead before using them, and Claude also asks your permission before a tool you haven't allowed.
 
 - **Send:**
   - `send_to_sequencer` adds leads and their drafts to a campaign in your own Instantly, Smartlead, lemlist, HeyReach or Apollo account. It never starts or resumes the campaign; you send from there.
@@ -69,16 +101,6 @@ Raven returns the business contact details of named people: name, role, the work
 
 See the [privacy policy](https://ravenoutreach.com/privacy) and [terms](https://ravenoutreach.com/terms).
 
-## Troubleshooting
-
-- **Raven's tools don't appear, or Claude says Raven needs sign-in:** choose **raven** in Claude Code's list of MCP servers and sign in again in your browser.
-- **Raven's tools appear twice:** you've also added the Raven connector in Claude. Both reach the same Raven account; turn one of them off.
-- **A call stops with a funds or plan message, or Raven says the team is waiting:** the funds have run out or the month's limit is reached. Claude shares the Billing link: add funds or raise the limit there, and the team can work again.
-- **No email found:** the site doesn't publish one Raven can read. Raven never guesses one; ask Claude to find the right person at the company instead, or use the company's contact form.
-- **A site was skipped:** it opted out of Raven, or its robots.txt rules don't allow Raven. That's on purpose.
-- **A team seems quiet:** teams work in short stretches through the day, up to their daily hours. Ask "How's my Raven team doing?" to see what each teammate is on.
-- **Anything else:** email support@ravenoutreach.com.
-
 ## Support
 
-support@ravenoutreach.com · [Docs](https://ravenoutreach.com/docs)
+support@ravenoutreach.com · [Raven with Claude](https://ravenoutreach.com/docs/claude?from=plugin) · [Docs](https://ravenoutreach.com/docs)

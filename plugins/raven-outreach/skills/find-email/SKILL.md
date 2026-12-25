@@ -5,15 +5,30 @@ description: Use when the user wants the contact email for a company or website,
 
 # Find a company's published email
 
-## Before you start
+## Connect Raven first
 
-Raven's tools come from this plugin's `raven` connection. If they aren't available, or a call says Raven needs sign-in, ask the user to sign in to Raven: in Claude Code, from its list of MCP servers (choose **raven**); in Claude apps, under Settings → Connectors. New Raven accounts start with free funds to try the team.
+Every Raven tool needs this plugin's `raven` connection, the free ones too, and adding the plugin doesn't connect it. If Raven's tools aren't available, or a call says Raven needs sign-in:
+
+1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with free funds.
+2. If this app gives you a connect button for Raven, show that. If not, give the steps for the app they're in, and the first set if you can't tell:
+   - **Claude desktop app, claude.ai or Cowork**
+     1. In the sidebar, select **Plugins** (or **Customize**, then **Plugins**, where Claude still has the older name), and open **Raven**.
+     2. On Raven's page, find its **raven** connector (it may be on a **Connectors** tab). Add it if it isn't added yet, then connect it. On a Team or Enterprise plan, an Owner may have to add it first.
+     3. Raven opens in the browser. Sign in, or make a free account the same way, then select **Approve**. The connector then says **Connected**. If the sign-in page has timed out, connect again from Raven's page in Claude: it has to be finished within 15 minutes.
+     4. Come back to this chat and say it's done.
+   - **Claude Code**: type `/mcp`, choose **raven**, then **Authenticate**, and finish in the browser.
+3. Once Raven is connected, go straight on with what they first asked, without making them ask again. If its tools still don't appear, have them check, in this order: the **raven** connector says **Connected**; Raven is on in this chat (**+** in the message box, then **Connectors** or **Plugins**); then a new chat, with their request written out for them to paste.
+
+Always give the steps here first, so they needn't leave Claude. Under them, or if they get stuck, add the help page with a short video: https://ravenoutreach.com/docs/claude?from=plugin
+
+Don't describe a result, a count or an email as Raven's before a Raven tool has returned it.
 
 ## Find it
 
 - One site: `find_email` with `url`. Several: `urls` (a list of websites; the plan sets how many at once).
 - Show each email with its source page, so the user can see where it was published.
 - No email found means the site doesn't publish one Raven can read. Say so; never guess one or build one from a common pattern.
+- A site marked "not checked" means time ran out before Raven read it, not that it publishes no email. Send only those sites again, a few at a time. If they still aren't checked, say so.
 - Sites marked `opted_out` or `robots_disallowed` are left out on purpose: say that, and move on.
 
 Nothing is kept: these lookups aren't stored in the user's account.
