@@ -1,7 +1,7 @@
 {
   "name": "raven-outreach",
   "displayName": "Raven",
-  "version": "1.1.1",
+  "version": "1.1.3",
   "description": "Find leads, find customers and find the email addresses businesses publish. Raven reads company websites live, shows the page each published email came from, finds people asking for what you sell, and writes cold emails from what each site says. For lead generation, sales prospecting and a startup's first customers. Sends leads to your own Instantly, Smartlead, lemlist, HeyReach, Apollo, HubSpot or Clay.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
