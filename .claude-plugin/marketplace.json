@@ -9,16 +9,24 @@
     {
       "name": "raven-outreach",
       "source": "./plugins/raven-outreach",
-      "description": "Find customers for what you're building: B2B leads and local businesses with published emails, people asking for what you sell, lookalike companies, newsletters and podcasts that reach your buyers, and cold emails grounded in each website. Sends leads to your own Instantly, Smartlead, lemlist, HeyReach, Apollo, HubSpot or Clay.",
-      "version": "1.0.0",
+      "description": "Find leads, find customers and find the email addresses businesses publish. Raven reads company websites live, shows the page each published email came from, finds people asking for what you sell, and writes cold emails from what each site says. For lead generation, sales prospecting and a startup's first customers. Sends leads to your own Instantly, Smartlead, lemlist, HeyReach, Apollo, HubSpot or Clay.",
+      "version": "1.1.0",
       "category": "sales",
       "tags": [
-        "sales",
+        "find-leads",
         "lead-generation",
+        "b2b-leads",
+        "find-customers",
+        "first-customers",
+        "find-email",
+        "email-finder",
         "prospecting",
         "cold-email",
+        "sales",
         "outreach",
-        "gtm"
+        "local-business-leads",
+        "lookalike-companies",
+        "buying-signals"
       ]
     }
   ]

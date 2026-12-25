@@ -1,11 +1,16 @@
-# Raven for Claude Code
+# Raven Outreach for Claude
 
-Find customers for what you're building, from inside Claude Code: B2B leads and local businesses with published emails, people asking for what you sell, companies like your best customers, newsletters and podcasts that reach your buyers, and cold emails grounded in each company's website.
+Find leads and your first customers from inside Claude. Raven reads company websites live, finds the business email each one publishes, shows you the page it came from, and writes a cold email from what the site says. It also finds people asking for what you sell, companies like your best customers, and newsletters and podcasts that reach your buyers.
 
-The plugin connects Claude to [Raven](https://ravenoutreach.com) and adds eight skills. Claude picks the right one from what you ask, and asks you before anything that puts Raven's team to work.
+Try this first, with your own kind of business and place:
+
+> Use Raven to find dentists in Portland, Oregon, and the email each one publishes on its own website.
+
+The plugin connects Claude to [Raven](https://ravenoutreach.com) and adds nine skills. Claude picks the right one from what you ask, and asks you before anything that puts Raven's team to work.
 
 | Skill | Ask, for example |
 |---|---|
+| `find-leads` | "Find me 50 leads: software companies hiring their first salesperson." |
 | `find-customers` | "Who should I sell this project to? Find me my first 50 customers." |
 | `local-leads` | "Find independent dental practices in Portland with an email, and write each a first email." |
 | `find-email` | "What's the contact email on Acme's website, and where is it published?" |
@@ -31,7 +36,7 @@ Add Raven from Claude's plugin directory. The first time Claude needs Raven, sig
 
 ## What it sends, and where
 
-The plugin runs nothing on your machine. It adds one remote connection, Raven's server at `https://api.ravenoutreach.com/mcp` (the same server as the Raven connector in Claude's connector directory), and eight skills (instructions for Claude).
+The plugin runs nothing on your machine. It adds one remote connection, Raven's server at `https://api.ravenoutreach.com/mcp` (the same server as the Raven connector in Claude's connector directory), and nine skills (instructions for Claude).
 
 - **What goes to Raven:** only what Claude passes to a Raven tool when you ask for something: website addresses, what you sell and who you're looking for, your answers to your team's questions, and the leads or tables you choose to send. Claude doesn't send your code or files to Raven. If you ask Claude to work out what you sell from your project, it reads the project's own description in your session and sends Raven only a short description of the product.
 - **Sign-in:** you sign in to Raven in your browser; Claude Code keeps the sign-in token.
