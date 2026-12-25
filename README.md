@@ -1,4 +1,4 @@
-# Raven Outreach for Claude
+# Raven for Claude
 
 Find leads and your first customers from inside Claude. Raven reads company websites live, finds the business email each one publishes, shows you the page it came from, and writes a cold email from what the site says. It also finds people asking for what you sell, companies like your best customers, and newsletters and podcasts that reach your buyers.
 
