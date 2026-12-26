@@ -10,16 +10,19 @@ description: Use when the user wants more companies like their best customers, a
 Every Raven tool needs this plugin's `raven` connection, the free ones too, and adding the plugin doesn't connect it. If Raven's tools aren't available, or a call says Raven needs sign-in:
 
 1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with free funds.
-2. If this app gives you a connect button for Raven, show that. If not, give the steps for the app they're in, and the first set if you can't tell:
-   - **Claude desktop app, claude.ai or Cowork**
-     1. In the sidebar, select **Plugins** (or **Customize**, then **Plugins**, where Claude still has the older name), and open **Raven**.
-     2. On Raven's page, find its **raven** connector (it may be on a **Connectors** tab). Add it if it isn't added yet, then connect it. On a Team or Enterprise plan, an Owner may have to add it first.
-     3. Raven opens in the browser. Sign in, or make a free account the same way, then select **Approve**. The connector then says **Connected**. If the sign-in page has timed out, connect again from Raven's page in Claude: it has to be finished within 15 minutes.
-     4. Come back to this chat and say it's done.
-   - **Claude Code**: type `/mcp`, choose **raven**, then **Authenticate**, and finish in the browser.
+2. If this app gives you a connect button for Raven, show that. If not, give the steps below for the app they're in, and the first set if you can't tell.
 3. Once Raven is connected, go straight on with what they first asked, without making them ask again. If its tools still don't appear, have them check, in this order: the **raven** connector says **Connected**; Raven is on in this chat (**+** in the message box, then **Connectors** or **Plugins**); then a new chat, with their request written out for them to paste.
 
-Always give the steps here first, so they needn't leave Claude. Under them, or if they get stuck, add the help page with a short video: https://ravenoutreach.com/docs/claude?from=plugin
+**In the Claude desktop app, Claude on the web or Cowork:**
+
+1. In the sidebar, select **Plugins** (or **Customize**, then **Plugins**, where Claude still has the older name), and open **Raven**.
+2. On Raven's page, find its **raven** connector (it may be on a **Connectors** tab). Add it if it isn't added yet, then connect it. On a Team or Enterprise plan, an Owner may have to add it first.
+3. Raven opens in the browser. Sign in, or make a free account the same way, then select **Approve**. The connector then says **Connected**. If the sign-in page has timed out, connect again from Raven's page in Claude: it has to be finished within 15 minutes.
+4. Come back to this chat and say it's done.
+
+**In Claude Code:** open its list of MCP servers, choose **raven**, pick the option to sign in, and finish in the browser.
+
+Always give the steps here first, so they needn't leave Claude. Under them, or if they get stuck, mention the help page with a short video: it's called "Use Raven with Claude", in the docs on Raven's website.
 
 Don't describe a result, a count or an email as Raven's before a Raven tool has returned it.
 
