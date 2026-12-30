@@ -37,7 +37,7 @@ If they don't know who to sell to yet, follow the find-customers skill from its 
 ## 2. Pick the way in
 
 - **They ask for a Raven team**, or they want a big list (100 or more) and have used Raven before (they say so, or ask for "more like last time"): go straight to step 5.
-- **A kind of local business and a place** ("dentists in Portland"): once Raven is connected, call `find_businesses` straight away. It's free, and it shows how many there are and a few examples. Then follow the local-leads skill: its step 1 finds five with an email, then more, on the same 50 free. If it says its directory doesn't cover that country, go to step 3.
+- **A kind of local business and a place** ("dentists in Portland"): once Raven is connected, call `find_businesses` straight away. It's free, and it answers in about a second with how many there are and the first ten with their websites. Show that list at once, then follow the local-leads skill for their emails, on the same 50 free. If it says its directory doesn't cover that country, go to step 3.
 - **Any other kind of company** ("SaaS companies hiring their first salesperson"), example websites or not, and also when they name a number like 50 or 200: go to step 3, then on from there. Use any examples to know what to look for.
 - **Companies like ones they name** ("more like Acme"): go to step 3 too, and look for companies like those. Past the 50 free ones, the lookalikes skill finds more; it's paid work, so say so first.
 - **Websites they already have**: follow the find-email skill.

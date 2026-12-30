@@ -41,7 +41,7 @@ Offer three distinct audiences (templates in the audience playbooks, the file ca
 - **Audience partners**: newsletters, podcasts and communities that already reach those buyers (the find-partners skill).
 - **Channel partners**: agencies, consultants or complementary tools serving the same buyers.
 
-Ask which to start with. For direct buyers in one place, `find_businesses` shows a free count and examples: follow the local-leads skill, which finds them on the same 50 free.
+Ask which to start with. For direct buyers in one place, `find_businesses` lists them with their websites, free: follow the local-leads skill, on the same 50 free.
 
 ## 3. Show five companies, then more (free)
 
