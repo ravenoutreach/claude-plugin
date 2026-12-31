@@ -31,7 +31,7 @@ Don't describe a result, a count or an email as Raven's before a Raven tool has 
 1. `list_teams`, then `get_team` for each team at work (or the one the user means).
 2. `list_tasks` for each: tasks with status `waiting` are teammates' questions. Put these first, in the teammate's words, with any choices offered. Send the user's answer with `answer_question`; the teammate picks up from there.
 3. A team waiting for plan approval: show the plan; `approve_plan` only when the user says go.
-4. If `get_account` says the team can't work right now (out of funds, a lapsed monthly plan, or the monthly limit), say so plainly with its Billing link.
+4. If `get_account` says the team can't work right now (the month's leads are done, out of funds, or a payment failed), say so plainly with its Billing link.
 
 ## 2. What's new
 

@@ -9,7 +9,7 @@ description: Use when the user wants cold emails, LinkedIn notes or contact-form
 
 Every Raven tool needs this plugin's `raven` connection, the free ones too, and adding the plugin doesn't connect it. If Raven's tools aren't available, or a call says Raven needs sign-in:
 
-1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with free funds.
+1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with some free work.
 2. If this app gives you a connect button for Raven, show that. If not, give the steps below for the app they're in, and the first set if you can't tell.
 3. Once Raven is connected, go straight on with what they first asked, without making them ask again. If its tools still don't appear, have them check, in this order: the **raven** connector says **Connected**; Raven is on in this chat (**+** in the message box, then **Connectors** or **Plugins**); then a new chat, with their request written out for them to paste.
 

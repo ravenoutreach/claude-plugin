@@ -11,7 +11,7 @@ Raven researches public business websites live. Its research team (Raven plans; 
 
 Every Raven tool needs this plugin's `raven` connection, the free ones too, and adding the plugin doesn't connect it. If Raven's tools aren't available, or a call says Raven needs sign-in:
 
-1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with free funds.
+1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with some free work.
 2. If this app gives you a connect button for Raven, show that. If not, give the steps below for the app they're in, and the first set if you can't tell.
 3. Once Raven is connected, go straight on with what they first asked, without making them ask again. If its tools still don't appear, have them check, in this order: the **raven** connector says **Connected**; Raven is on in this chat (**+** in the message box, then **Connectors** or **Plugins**); then a new chat, with their request written out for them to paste.
 
@@ -66,7 +66,8 @@ The first 50 companies with a published email are free: five to start with, then
 Do this when they ask for first emails, say they have enough companies, or reach 50. Call `get_account`, then offer a first email to each, or to the ones they choose. Say what it uses before you write anything:
 
 - **Pays from funds:** "Want a first email to each? It uses a little of the funds in your Raven account, and nothing is charged to you unless you add more." Say how much is left, and say "free funds" if you know they haven't added any themselves.
-- **Pays monthly:** "Want a first email to each? It takes a minute or two of your team's time, on your monthly bill."
+- **On the monthly plan (`leads_plan`):** "Want a first email to each? It's part of your plan." Say how many of this month's leads are left.
+- **On an older monthly plan:** "Want a first email to each? It goes on your monthly bill."
 - **The team can't work now:** say why, in plain words, and give the Billing link. The companies you found are still theirs to use.
 
 On their yes, call `draft_outreach` with the `urls`, `product` and `channel`, and their own rules for first emails in `tone`, as the ground rules say. Show each email with what it's based on, and pass on what Raven says is left.
@@ -75,15 +76,15 @@ On their yes, call `draft_outreach` with the `urls`, `product` and `channel`, an
 
 This is for more than 50 companies, a named person at each, or leads every day. If they only want more companies and have fewer than 50 with an email, go back to step 3 instead: those are free. At 50, say that was the last of the free ones, and that Raven's team can go on from there.
 
-It's paid work, so the cost comes before the start, every time.
+It's paid work, so say what it uses before the start, every time.
 
-If `list_teams` shows a team that already looks for this kind of company, offer to have it find more (`update_lead_list` raises its target) before you suggest a new one. Say the cost first either way.
+If `list_teams` shows a team that already looks for this kind of company, offer to have it find more (`update_lead_list` raises its target) before you suggest a new one. Say first what it uses, either way.
 
-1. Call `get_account`, unless you just did. Say in one short message what it costs and what they have: the team's time costs `hourly_usd` an hour, charged by the minute, and the funds left buy about so many minutes (funds left divided by `hourly_usd`, times 60, rounded down). Say that making the plan uses some of it too. If the funds cover less than half an hour, say plainly that they will most likely run out before the list is done, perhaps before the first lead, and that they can add funds first on Billing. On a monthly account, say what an hour costs and what's left of the monthly limit.
-2. Unless they've asked for more, suggest a small plan of about 10 companies to start. It's what the team aims for, not a promise: never promise how many leads the money buys. Agree how many hours a day the team may work (`daily_hours`; 3 when you leave it out, so set it lower for a small plan). Ask for the place too, if they haven't said. **Nothing starts without their yes, planning included**, and a yes to planning isn't a yes to the plan.
+1. Call `get_account`, unless you just did. Say in one short message what the work uses and what they have. On the monthly plan (`leads_plan`): the leads count towards this month's, and how many are left. Otherwise it comes from the funds in their Raven account, making the plan included: say what's left, that a small amount may run out before the list is done, and that the whole team is $99 a month on Billing after that. Never quote an hourly price or work out minutes.
+2. Unless they've asked for more, suggest a small plan of about 10 companies to start. It's what the team aims for, not a promise: never promise how many leads they'll get. Ask for the place too, if they haven't said. **Nothing starts without their yes, planning included**, and a yes to planning isn't a yes to the plan.
 3. `create_team` with `product` and a `brief`: the kind of business, what their website should show, the place, what to leave out, about how many companies to aim for, the ones they liked as examples, the websites they already have as ones to leave out, and their rules for first emails (100–600 words works best).
 4. `get_team` with `wait_for: "plan"` and `wait_seconds: 45`. Raven may ask a few questions first: relay them and send the answers with `message_team`.
-5. Show the plan, and beside it what an hour costs and the funds left now (`get_account` again, since planning used some). If the plan is much bigger than they asked for, say so, and offer to have Raven make it smaller. **Call `approve_plan` only when the user says go.**
+5. Show the plan, and beside it what they have left now (`get_account` again). If the plan is much bigger than they asked for, say so, and offer to have Raven make it smaller. **Call `approve_plan` only when the user says go.**
 6. As leads arrive: `get_leads` (`wait_seconds: 45`), or `get_team` for each teammate's progress. Teammates may ask the user something: `list_tasks` shows it (status `waiting`), `answer_question` sends the answer.
 
 ## 6. Keep it going
@@ -93,7 +94,7 @@ Once the user has seen good leads, offer one next step at a time:
 - Raise a finished segment's target (`update_lead_list`) or add another audience.
 - Repeat the search on a schedule (`create_schedule`), or watch for people asking for what they sell (the buying-signals skill).
 
-A new account starts with a small amount of free funds for the team's time. When a call stops because they ran out, or at a plan's limit, say so plainly and share the Billing link from the error or `get_account`. Don't bring up plans otherwise.
+A new account made here starts with a small amount of free work. When a call stops because it ran out, or at a plan's limit, say so plainly and share the Billing link from the error or `get_account`. Don't bring up plans otherwise.
 
 ## Ground rules
 

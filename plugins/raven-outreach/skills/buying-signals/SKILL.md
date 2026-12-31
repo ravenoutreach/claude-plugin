@@ -9,7 +9,7 @@ description: Use when the user wants people who are asking for what they sell ri
 
 Every Raven tool needs this plugin's `raven` connection, the free ones too, and adding the plugin doesn't connect it. If Raven's tools aren't available, or a call says Raven needs sign-in:
 
-1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with free funds.
+1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with some free work.
 2. If this app gives you a connect button for Raven, show that. If not, give the steps below for the app they're in, and the first set if you can't tell.
 3. Once Raven is connected, go straight on with what they first asked, without making them ask again. If its tools still don't appear, have them check, in this order: the **raven** connector says **Connected**; Raven is on in this chat (**+** in the message box, then **Connectors** or **Plugins**); then a new chat, with their request written out for them to paste.
 
@@ -28,7 +28,7 @@ Don't describe a result, a count or an email as Raven's before a Raven tool has 
 
 ## Before you start
 
-- Call `get_account` once: it says the plan, the funds left, and whether the team can work now.
+- Call `get_account` once: it says the plan, what's left, and whether the team can work now.
 
 ## 1. Search (ask first)
 
@@ -44,7 +44,7 @@ Show each post with its link, the quote, who posted it, the intent score (0–10
 
 If the search found real buyers, offer to repeat it: `create_buying_signal_watch` with the same `query` and `product`, a `cadence` (daily or weekly) and a table. Each run adds only new posts. `list_buying_signal_watches` shows them; `delete_buying_signal_watch` stops one.
 
-The team stops when the account's funds run out, and a plan has limits on how much it runs; when a call stops because of either, say so plainly and share the Billing link from the error or `get_account`. Don't bring up plans otherwise.
+The team stops when this month's leads are done or the account's funds run out, and a plan has limits on how much it runs; when a call stops because of either, say so plainly and share the Billing link from the error or `get_account`. Don't bring up plans otherwise.
 
 ## Ground rules
 

@@ -22,7 +22,7 @@ These are for the Claude desktop app and claude.ai. You don't need a terminal. T
 
    You get the same 50 free, each with the email it publishes and the page it's on. Claude says what paid work costs, and asks you, before any of it starts.
 
-A new Raven account needs no card and starts with free funds to try the team. On a Claude Team or Enterprise plan, an Owner may have to add Raven's connector before you can connect it.
+A new Raven account needs no card and starts with some free work to try the team. On a Claude Team or Enterprise plan, an Owner may have to add Raven's connector before you can connect it.
 
 ### In Claude Code
 
@@ -67,10 +67,10 @@ You can also start a skill yourself: type `/` in the message box and choose it.
 - **You can't add the connector:** on a Team or Enterprise plan, ask an Owner of your organization to add it, then connect it with your own Raven account.
 - **The sign-in page timed out:** a connection has to be finished within 15 minutes. Go back to Raven's page in Claude and connect again.
 - **You already use Raven's connector in Claude:** the plugin reaches the same Raven account, so its connector may already say **Connected**.
-- **A call stops with a funds or plan message, or Raven says the team is waiting:** the funds have run out or the month's limit is reached. Claude shares the Billing link: add funds or raise the limit there, and the team can work again.
+- **A call stops with a funds or plan message, or Raven says the team is waiting:** the month's leads are done, or the free start is used up. Claude shares the Billing link: get more leads or start the $99 monthly plan there, and the team can work again.
 - **No email found:** the site doesn't publish one Raven can read. Raven never guesses one; ask Claude to find the right person at the company instead, or use the company's contact form.
 - **A site was skipped:** it opted out of Raven, or its robots.txt rules don't allow Raven. That's on purpose.
-- **A team seems quiet:** teams work in short stretches through the day, up to their daily hours. Ask "How's my Raven team doing?" to see what each teammate is on.
+- **A team seems quiet:** teams work in short stretches through the day. Ask "How's my Raven team doing?" to see what each teammate is on.
 - **Still stuck?** Open [Raven with Claude](https://ravenoutreach.com/docs/claude?from=plugin) for the steps and the video, or email support@ravenoutreach.com.
 
 ## What it sends, and where
@@ -95,7 +95,7 @@ Most of Raven's tools read: they search, look things up and return results. The 
   - `message_team` sends your message to your Raven team. `report_outreach` tells Raven what happened to emails you sent; a bounce, unsubscribe or complaint stops that person being contacted through Raven again.
   - No tool sends an email, LinkedIn message or contact-form message itself. Raven writes drafts; you send them.
 - **Delete:** `delete_team`, `purge_team`, `delete_schedule`, `delete_signal_monitor` and `delete_buying_signal_watch` permanently delete what they name from your Raven account. `update_task` can cancel a teammate's task, and `update_team` can pause or archive a team.
-- **Pay:** no tool makes a payment or changes your plan; you add funds or change your plan only in Raven's Billing page. Tools that put Raven's team to work (for example `create_team`, `approve_plan`, `run_column`, `fill_from_directory`, `draft_outreach`, the lookalike, partner and buying-signal searches, or raising a team's daily hours or a target) use the time teammates work, paid from your funds (a new account starts with free funds) or billed by monthly invoice, up to your monthly limit.
+- **Pay:** no tool makes a payment or changes your plan; you pay or change your plan only in Raven's Billing page. Tools that put Raven's team to work (for example `create_team`, `approve_plan`, `run_column`, `fill_from_directory`, `draft_outreach`, the lookalike, partner and buying-signal searches, or raising a team's target) use your plan: $99 a month for the whole team. A new account made in Claude starts with some free work.
 - **Publish or change access:** no tool publishes anything publicly or changes who can access your account, workspaces or connected tools.
 
 ## Whose data Raven returns, and how to be removed

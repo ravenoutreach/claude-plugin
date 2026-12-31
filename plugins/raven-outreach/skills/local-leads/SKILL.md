@@ -9,7 +9,7 @@ description: Use when the user wants a list of local or regional businesses of a
 
 Every Raven tool needs this plugin's `raven` connection, the free ones too, and adding the plugin doesn't connect it. If Raven's tools aren't available, or a call says Raven needs sign-in:
 
-1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with free funds.
+1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with some free work.
 2. If this app gives you a connect button for Raven, show that. If not, give the steps below for the app they're in, and the first set if you can't tell.
 3. Once Raven is connected, go straight on with what they first asked, without making them ask again. If its tools still don't appear, have them check, in this order: the **raven** connector says **Connected**; Raven is on in this chat (**+** in the message box, then **Connectors** or **Plugins**); then a new chat, with their request written out for them to paste.
 
@@ -34,7 +34,7 @@ The first 50 businesses are free, with the email each one publishes: ten at a ti
 2. **Show the list at once**, before you call anything else: how many match, then a table with Business, Website and Where. Finding emails takes longer, so don't make them wait for it to see who is there. If these aren't the kind they mean, narrow by its categories or the place, and show the new list.
 3. **Then ask one question:** "Do you want a way to reach these? I can look for the email each one publishes on its own website, which is free, or for the right person at each, such as the owner, with their work email. That second one is a people search by Raven's team, and it's paid work." If they've already asked for emails, show the list and go straight on to step 4.
 4. **The email each one publishes:** say that you're reading their websites, then call `find_email` with five `urls` a call. After each call, show what it found before you make the next one, so they see it grow. Check each website once. If a call fails, go on with the next five. If an answer says that some sites were "not checked" because time ran out, send only those once more, and count them as "Couldn't check" if they still aren't.
-5. **The right person at each:** once they've said yes to paid work, call `find_people` with five `urls` a call and the `role` they want, the owner if they don't say. Show who was found after each call, and pass on what it says about funds left.
+5. **The right person at each:** once they've said yes to paid work, call `find_people` with five `urls` a call and the `role` they want, the owner if they don't say. Show who was found after each call, and pass on what it says is left.
    - Show these columns: Business, Where, Published email, Page it's on. Give the email exactly as `find_email` returned it, with its `source_url`. A shared general inbox is fine: say it reaches the business, not a named person. Leave out an address nobody reads, one that only sends automatic messages, and count that business as publishing none.
    - Show a business without one as "None published", or "Couldn't check" when its site didn't load. Never guess an email. If every `find_email` call failed, say that Raven's email check isn't working just now.
    - If the user named something a business must have, like taking new patients, check that on its site, or say you couldn't confirm it.
@@ -48,7 +48,7 @@ For a first email to each of these, follow step 4 of the find-leads skill.
 
 This is for more than 50 businesses, the right person at each, answers about each one, or a Raven team when they ask for one. If they only want more businesses and have fewer than 50 with an email, go back to step 1 instead: those are free. At 50, say that was the last of the free ones, and that Raven's team can go on from there.
 
-Call `get_account` once, now that paid work comes next: it says the plan, the funds left, and whether the team can work now. Say that the businesses so far were free, that the team may find some of the same ones again, that its work uses the team's time, what an hour costs and what funds are left. If the funds cover less than half an hour, say that they may run out before the list is done, and suggest starting with about 10. Agree how many to add (`target`) and the hours a day (`daily_hours`), then `fill_from_directory`. It adds businesses to a Lead List table as it checks them. If the user already has their own list of websites, use `create_table` and `add_rows` instead.
+Call `get_account` once, now that paid work comes next: it says the plan, what's left, and whether the team can work now. Say that the businesses so far were free, that the team may find some of the same ones again, that its work uses their plan or funds, and what's left. If that's little, say that it may run out before the list is done, and suggest starting with about 10. Agree how many to add (`target`), then `fill_from_directory`. It adds businesses to a Lead List table as it checks them. If the user already has their own list of websites, use `create_table` and `add_rows` instead.
 
 ## 3. Say what they sell
 
@@ -64,7 +64,7 @@ Call `get_account` once, now that paid work comes next: it says the plan, the fu
 
 ## 5. Send and keep it going
 
-Offer to send the rows to their sequencer or CRM (the write-outreach skill), to add more businesses, or to watch key sites for changes (`create_signal_monitor`). The team stops when the account's funds run out, and a plan has limits on how much it does; when a call stops because of either, say so plainly and share the Billing link from the error or `get_account`. Don't bring up plans otherwise.
+Offer to send the rows to their sequencer or CRM (the write-outreach skill), to add more businesses, or to watch key sites for changes (`create_signal_monitor`). The team stops when this month's leads are done or the account's funds run out, and a plan has limits on how much it does; when a call stops because of either, say so plainly and share the Billing link from the error or `get_account`. Don't bring up plans otherwise.
 
 ## Ground rules
 

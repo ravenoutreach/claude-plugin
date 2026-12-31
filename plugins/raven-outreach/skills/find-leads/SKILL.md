@@ -11,7 +11,7 @@ This skill shows the user five real companies first, then more, up to 50 of them
 
 Every Raven tool needs this plugin's `raven` connection, the free ones too, and adding the plugin doesn't connect it. If Raven's tools aren't available, or a call says Raven needs sign-in:
 
-1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with free funds.
+1. Say in a sentence or two that Raven isn't connected yet and that connecting is what lets you do what they asked. A new Raven account is free to make, needs no card and starts with some free work.
 2. If this app gives you a connect button for Raven, show that. If not, give the steps below for the app they're in, and the first set if you can't tell.
 3. Once Raven is connected, go straight on with what they first asked, without making them ask again. If its tools still don't appear, have them check, in this order: the **raven** connector says **Connected**; Raven is on in this chat (**+** in the message box, then **Connectors** or **Plugins**); then a new chat, with their request written out for them to paste.
 
@@ -65,7 +65,8 @@ The first 50 companies with a published email are free: five to start with, then
 Do this when they ask for first emails, say they have enough companies, or reach 50. Call `get_account`, then offer a first email to each, or to the ones they choose. Say what it uses before you write anything:
 
 - **Pays from funds:** "Want a first email to each? It uses a little of the funds in your Raven account, and nothing is charged to you unless you add more." Say how much is left, and say "free funds" if you know they haven't added any themselves.
-- **Pays monthly:** "Want a first email to each? It takes a minute or two of your team's time, on your monthly bill."
+- **On the monthly plan (`leads_plan`):** "Want a first email to each? It's part of your plan." Say how many of this month's leads are left.
+- **On an older monthly plan:** "Want a first email to each? It goes on your monthly bill."
 - **The team can't work now:** say why, in plain words, and give the Billing link. The companies you found are still theirs to use.
 
 On their yes, call `draft_outreach` with the `urls`, `product` and `channel`, and their own rules for first emails in `tone`, as the ground rules say. Show each email with what it's based on, and pass on what Raven says is left.
@@ -74,7 +75,7 @@ On their yes, call `draft_outreach` with the `urls`, `product` and `channel`, an
 
 More than 50 companies, a named person at each, or leads every day is paid work for Raven's team. If they only want more companies and have fewer than 50 with an email, go back to step 3 instead: those are free. At 50, say that was the last of the free ones, and that Raven's team can go on from there as paid work.
 
-For the paid work, follow the find-customers skill from its step 5: it says what the work costs and what funds are left before anything starts, and suggests a small plan first. The companies they liked go in the `brief` as examples of a good fit, and the websites they already have as ones to leave out.
+For the paid work, follow the find-customers skill from its step 5: it says what the work uses and what's left before anything starts, and suggests a small plan first. The companies they liked go in the `brief` as examples of a good fit, and the websites they already have as ones to leave out.
 
 ## 6. Show the leads
 
