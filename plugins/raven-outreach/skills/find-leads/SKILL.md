@@ -64,7 +64,7 @@ The first 50 companies with a published email are free: five to start with, then
 
 Do this when they ask for first emails, say they have enough companies, or reach 50. Call `get_account`, then offer a first email to each, or to the ones they choose. Say what it uses before you write anything:
 
-- **Pays from funds:** "Want a first email to each? It uses a little of the funds in your Raven account, and nothing is charged to you unless you add more." Say how much is left, and say "free funds" if you know they haven't added any themselves.
+- **Working from what's left in the account:** "Want a first email to each? It uses a little of the free work in your Raven account, and nothing is charged." Say how much is left. Call it free only when `get_account` does.
 - **On the monthly plan (`leads_plan`):** "Want a first email to each? It's part of your plan." Say how many of this month's leads are left.
 - **On an older monthly plan:** "Want a first email to each? It goes on your monthly bill."
 - **The team can't work now:** say why, in plain words, and give the Billing link. The companies you found are still theirs to use.
